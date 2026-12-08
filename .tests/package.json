@@ -6,7 +6,7 @@
     "clean": "rm -rf ./test-results && rm -rf ./tmp"
   },
   "devDependencies": {
-    "@playwright/test": "^1.58.2",
+    "@playwright/test": "^1.65.1",
     "@types/fs-extra": "^11.0.4",
     "@types/node": "^25.5.0",
     "execa": "^9.6.1",
