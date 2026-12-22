@@ -53,13 +53,13 @@ importers:
     devDependencies:
       '@react-router/dev':
         specifier: '*'
-        version: 8.5.4(@react-router/serve@8.5.4(react-router@8.5.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2))(@vitejs/plugin-rsc@0.5.41(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.3(@types/node@22.15.3)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)))(babel-plugin-macros@3.1.0)(react-router@8.5.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2)(vite@8.4.3(@types/node@22.15.3)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))(wrangler@4.75.0)
+        version: 8.5.4(@react-router/serve@8.5.4(react-router@8.5.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2))(@vitejs/plugin-rsc@0.5.41(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)))(babel-plugin-macros@3.1.0)(react-router@8.5.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2)(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))(wrangler@4.75.0)
       '@tailwindcss/vite':
         specifier: ^4.3.5
-        version: 4.3.5(vite@8.4.3(@types/node@22.15.3)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))
+        version: 4.3.5(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))
       '@types/node':
-        specifier: ^22
-        version: 22.15.3
+        specifier: ^26
+        version: 26.6.12
       '@types/react':
         specifier: ^19.3.4
         version: 19.3.4
@@ -74,7 +74,7 @@ importers:
         version: 7.0.2
       vite:
         specifier: ^8.4.3
-        version: 8.4.3(@types/node@22.15.3)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)
+        version: 8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)
 
   node-custom-server:
     dependencies:
@@ -108,10 +108,10 @@ importers:
     devDependencies:
       '@react-router/dev':
         specifier: '*'
-        version: 8.5.4(@react-router/serve@8.5.4(react-router@8.5.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2))(@vitejs/plugin-rsc@0.5.41(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.3(@types/node@22.15.3)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)))(babel-plugin-macros@3.1.0)(react-router@8.5.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2)(vite@8.4.3(@types/node@22.15.3)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))(wrangler@4.75.0)
+        version: 8.5.4(@react-router/serve@8.5.4(react-router@8.5.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2))(@vitejs/plugin-rsc@0.5.41(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)))(babel-plugin-macros@3.1.0)(react-router@8.5.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2)(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))(wrangler@4.75.0)
       '@tailwindcss/vite':
         specifier: ^4.3.5
-        version: 4.3.5(vite@8.4.3(@types/node@22.15.3)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))
+        version: 4.3.5(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))
       '@types/compression':
         specifier: ^1.8.1
         version: 1.8.1
@@ -125,8 +125,8 @@ importers:
         specifier: ^1.9.10
         version: 1.9.10
       '@types/node':
-        specifier: ^22
-        version: 22.15.3
+        specifier: ^26
+        version: 26.6.12
       '@types/react':
         specifier: ^19.3.4
         version: 19.3.4
@@ -144,7 +144,7 @@ importers:
         version: 7.0.2
       vite:
         specifier: ^8.4.3
-        version: 8.4.3(@types/node@22.15.3)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)
+        version: 8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)
 
   unstable_rsc-data-mode-vite:
     dependencies:
@@ -175,7 +175,7 @@ importers:
         version: 0.5.20(tailwindcss@4.3.5)
       '@tailwindcss/vite':
         specifier: ^4.3.5
-        version: 4.3.5(vite@8.4.3(@types/node@24.5.2)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))
+        version: 4.3.5(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))
       '@types/compression':
         specifier: ^1.8.1
         version: 1.8.1
@@ -183,8 +183,8 @@ importers:
         specifier: ^5.0.6
         version: 5.0.6
       '@types/node':
-        specifier: ^24.0.3
-        version: 24.5.2
+        specifier: ^26
+        version: 26.6.12
       '@types/react':
         specifier: ^19.3.4
         version: 19.3.4
@@ -193,10 +193,10 @@ importers:
         version: 19.3.0(@types/react@19.3.4)
       '@vitejs/plugin-react':
         specifier: ^6.3.1
-        version: 6.3.1(vite@8.4.3(@types/node@24.5.2)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))
+        version: 6.3.1(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))
       '@vitejs/plugin-rsc':
         specifier: ~0.5.41
-        version: 0.5.41(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.3(@types/node@24.5.2)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))
+        version: 0.5.41(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))
       tailwindcss:
         specifier: ^4.3.5
         version: 4.3.5
@@ -205,10 +205,10 @@ importers:
         version: 7.0.2
       vite:
         specifier: ^8.4.3
-        version: 8.4.3(@types/node@24.5.2)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)
+        version: 8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)
       vite-plugin-devtools-json:
         specifier: ^1.1.2
-        version: 1.1.2(vite@8.4.3(@types/node@24.5.2)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))
+        version: 1.1.2(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))
 
   unstable_rsc-framework-mode:
     dependencies:
@@ -227,13 +227,13 @@ importers:
     devDependencies:
       '@react-router/dev':
         specifier: '*'
-        version: 8.5.4(@react-router/serve@8.5.4(react-router@8.5.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2))(@vitejs/plugin-rsc@0.5.41(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.3(@types/node@24.5.2)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)))(babel-plugin-macros@3.1.0)(react-router@8.5.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2)(vite@8.4.3(@types/node@24.5.2)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))(wrangler@4.75.0)
+        version: 8.5.4(@react-router/serve@8.5.4(react-router@8.5.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2))(@vitejs/plugin-rsc@0.5.41(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)))(babel-plugin-macros@3.1.0)(react-router@8.5.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2)(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))(wrangler@4.75.0)
       '@tailwindcss/vite':
         specifier: ^4.3.5
-        version: 4.3.5(vite@8.4.3(@types/node@24.5.2)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))
+        version: 4.3.5(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))
       '@types/node':
-        specifier: ^24.5.2
-        version: 24.5.2
+        specifier: ^26
+        version: 26.6.12
       '@types/react':
         specifier: ^19.3.4
         version: 19.3.4
@@ -242,10 +242,10 @@ importers:
         version: 19.3.0(@types/react@19.3.4)
       '@vitejs/plugin-react':
         specifier: ^6.3.1
-        version: 6.3.1(vite@8.4.3(@types/node@24.5.2)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))
+        version: 6.3.1(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))
       '@vitejs/plugin-rsc':
         specifier: ~0.5.41
-        version: 0.5.41(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.3(@types/node@24.5.2)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))
+        version: 0.5.41(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))
       tailwindcss:
         specifier: ^4.3.5
         version: 4.3.5
@@ -254,10 +254,10 @@ importers:
         version: 7.0.2
       vite:
         specifier: ^8.4.3
-        version: 8.4.3(@types/node@24.5.2)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)
+        version: 8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)
       vite-plugin-devtools-json:
         specifier: ^1.1.2
-        version: 1.1.2(vite@8.4.3(@types/node@24.5.2)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))
+        version: 1.1.2(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))
 
 packages:
 
@@ -1046,9 +1046,6 @@ packages:
 
   '@types/morgan@1.9.10':
     resolution: {integrity: sha512-sS4A1zheMvsADRVfT0lYbJ4S9lmsey8Zo2F7cnbYjWHP67Q0AwMYuuzLlkIM2N8gAbb9cubhIVFwcIN2XyYCkA==}
-
-  '@types/node@22.15.3':
-    resolution: {integrity: sha512-lX7HFZeHf4QG/J7tBZqrCAXwz9J5RD56Y6MpP0eJkka8p+K0RY/yBTW7CYFJ4VGCclxqOLKmiGP5juQc6MKgcw==}
 
   '@types/node@24.5.2':
     resolution: {integrity: sha512-FYxk1I7wPv3K2XBaoyH2cTnocQEu8AOZ60hPbsyukMPLv5/5qr7V1i8PLHdl6Zf87I+xZXFvPCXYjiTFq+YSDQ==}
@@ -2078,9 +2075,6 @@ packages:
     engines: {node: '>=16.20.0'}
     hasBin: true
 
-  undici-types@6.21.0:
-    resolution: {integrity: sha512-iwDZqg0QAGrg9Rav5H4n0M64c3mkR59cJ6wQp+7C4nI0gsmExaedaYLNO44eT4AtBBwjbTiGPMlt2Md0T9H9JQ==}
-
   undici-types@7.12.0:
     resolution: {integrity: sha512-goOacqME2GYyOZZfb5Lgtu+1IDmAlAEu5xnD3+xTzS10hT0vzpf0SPjkXwAw9Jm+4n/mQGDP3LO8CPbYROeBfQ==}
 
@@ -2617,7 +2611,7 @@ snapshots:
   '@poppinss/exception@1.2.3':
     optional: true
 
-  '@react-router/dev@8.5.4(@react-router/serve@8.5.4(react-router@8.5.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2))(@vitejs/plugin-rsc@0.5.41(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.3(@types/node@22.15.3)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)))(babel-plugin-macros@3.1.0)(react-router@8.5.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2)(vite@8.4.3(@types/node@22.15.3)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))(wrangler@4.75.0)':
+  '@react-router/dev@8.5.4(@react-router/serve@8.5.4(react-router@8.5.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2))(@vitejs/plugin-rsc@0.5.41(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)))(babel-plugin-macros@3.1.0)(react-router@8.5.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2)(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))(wrangler@4.75.0)':
     dependencies:
       '@babel/core': 7.29.7
       '@babel/generator': 7.29.7
@@ -2644,47 +2638,10 @@ snapshots:
       signal-exit: 4.1.0
       tinyglobby: 0.2.17
       valibot: 1.4.1(typescript@7.0.2)
-      vite: 8.4.3(@types/node@22.15.3)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)
+      vite: 8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)
     optionalDependencies:
       '@react-router/serve': 8.5.4(react-router@8.5.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2)
-      '@vitejs/plugin-rsc': 0.5.41(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.3(@types/node@22.15.3)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))
-      typescript: 7.0.2
-      wrangler: 4.75.0
-    transitivePeerDependencies:
-      - babel-plugin-macros
-      - supports-color
-
-  '@react-router/dev@8.5.4(@react-router/serve@8.5.4(react-router@8.5.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2))(@vitejs/plugin-rsc@0.5.41(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.3(@types/node@24.5.2)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)))(babel-plugin-macros@3.1.0)(react-router@8.5.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2)(vite@8.4.3(@types/node@24.5.2)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))(wrangler@4.75.0)':
-    dependencies:
-      '@babel/core': 7.29.7
-      '@babel/generator': 7.29.7
-      '@babel/parser': 7.29.7
-      '@babel/traverse': 7.29.7
-      '@babel/types': 7.29.7
-      '@react-router/node': 8.5.4(react-router@8.5.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2)
-      '@remix-run/node-fetch-server': 0.14.1
-      babel-dead-code-elimination: 1.0.12
-      chokidar: 5.0.0
-      dedent: 1.7.2(babel-plugin-macros@3.1.0)
-      es-module-lexer: 2.1.0
-      exit-hook: 5.1.0
-      isbot: 5.2.5
-      jsesc: 3.1.0
-      lodash: 4.18.1
-      p-map: 7.0.4
-      pathe: 2.0.3
-      picocolors: 1.1.1
-      pkg-types: 2.3.1
-      react-refresh: 0.18.0
-      react-router: 8.5.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      semver: 7.8.6
-      signal-exit: 4.1.0
-      tinyglobby: 0.2.17
-      valibot: 1.4.1(typescript@7.0.2)
-      vite: 8.4.3(@types/node@24.5.2)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)
-    optionalDependencies:
-      '@react-router/serve': 8.5.4(react-router@8.5.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@7.0.2)
-      '@vitejs/plugin-rsc': 0.5.41(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.3(@types/node@24.5.2)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))
+      '@vitejs/plugin-rsc': 0.5.41(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))
       typescript: 7.0.2
       wrangler: 4.75.0
     transitivePeerDependencies:
@@ -2856,39 +2813,32 @@ snapshots:
       postcss-selector-parser: 6.0.10
       tailwindcss: 4.3.5
 
-  '@tailwindcss/vite@4.3.5(vite@8.4.3(@types/node@22.15.3)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))':
+  '@tailwindcss/vite@4.3.5(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))':
     dependencies:
       '@tailwindcss/node': 4.3.5
       '@tailwindcss/oxide': 4.3.5
       tailwindcss: 4.3.5
-      vite: 8.4.3(@types/node@22.15.3)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)
-
-  '@tailwindcss/vite@4.3.5(vite@8.4.3(@types/node@24.5.2)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))':
-    dependencies:
-      '@tailwindcss/node': 4.3.5
-      '@tailwindcss/oxide': 4.3.5
-      tailwindcss: 4.3.5
-      vite: 8.4.3(@types/node@24.5.2)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)
+      vite: 8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)
 
   '@types/body-parser@1.19.5':
     dependencies:
       '@types/connect': 3.4.38
-      '@types/node': 24.5.2
+      '@types/node': 26.6.12
 
   '@types/compression@1.8.1':
     dependencies:
       '@types/express': 5.0.6
-      '@types/node': 24.5.2
+      '@types/node': 26.6.12
 
   '@types/connect@3.4.38':
     dependencies:
-      '@types/node': 24.5.2
+      '@types/node': 26.6.12
 
   '@types/estree@1.0.9': {}
 
   '@types/express-serve-static-core@5.1.4':
     dependencies:
-      '@types/node': 24.5.2
+      '@types/node': 26.6.12
       '@types/qs': 6.15.1
       '@types/range-parser': 1.2.7
       '@types/send': 1.2.1
@@ -2908,15 +2858,11 @@ snapshots:
 
   '@types/jsonfile@6.1.4':
     dependencies:
-      '@types/node': 24.5.2
+      '@types/node': 26.6.12
 
   '@types/morgan@1.9.10':
     dependencies:
-      '@types/node': 24.5.2
-
-  '@types/node@22.15.3':
-    dependencies:
-      undici-types: 6.21.0
+      '@types/node': 26.6.12
 
   '@types/node@24.5.2':
     dependencies:
@@ -2943,12 +2889,12 @@ snapshots:
 
   '@types/send@1.2.1':
     dependencies:
-      '@types/node': 24.5.2
+      '@types/node': 26.6.12
 
   '@types/serve-static@2.2.0':
     dependencies:
       '@types/http-errors': 2.0.4
-      '@types/node': 24.5.2
+      '@types/node': 26.6.12
 
   '@typescript/typescript-aix-ppc64@7.0.2':
     optional: true
@@ -3010,12 +2956,12 @@ snapshots:
   '@typescript/typescript-win32-x64@7.0.2':
     optional: true
 
-  '@vitejs/plugin-react@6.3.1(vite@8.4.3(@types/node@24.5.2)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))':
+  '@vitejs/plugin-react@6.3.1(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))':
     dependencies:
       '@rolldown/pluginutils': 1.1.2
-      vite: 8.4.3(@types/node@24.5.2)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)
+      vite: 8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)
 
-  '@vitejs/plugin-rsc@0.5.41(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.3(@types/node@22.15.3)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))':
+  '@vitejs/plugin-rsc@0.5.41(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))':
     dependencies:
       '@rolldown/pluginutils': 1.1.2
       es-module-lexer: 3.0.6
@@ -3027,24 +2973,8 @@ snapshots:
       srvx: 1.0.10
       strip-literal: 4.0.0
       turbo-stream: 3.2.1
-      vite: 8.4.3(@types/node@22.15.3)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)
-      vitefu: 1.1.4(vite@8.4.3(@types/node@22.15.3)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))
-    optional: true
-
-  '@vitejs/plugin-rsc@0.5.41(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.3(@types/node@24.5.2)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))':
-    dependencies:
-      '@rolldown/pluginutils': 1.1.2
-      es-module-lexer: 3.0.6
-      estree-walker: 3.0.3
-      magic-string: 1.4.5
-      obug: 3.0.0
-      react: 19.3.1
-      react-dom: 19.3.1(react@19.3.1)
-      srvx: 1.0.10
-      strip-literal: 4.0.0
-      turbo-stream: 3.2.1
-      vite: 8.4.3(@types/node@24.5.2)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)
-      vitefu: 1.1.4(vite@8.4.3(@types/node@24.5.2)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))
+      vite: 8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)
+      vitefu: 1.1.4(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1))
 
   accepts@2.0.0:
     dependencies:
@@ -3952,8 +3882,6 @@ snapshots:
       '@typescript/typescript-win32-arm64': 7.0.2
       '@typescript/typescript-win32-x64': 7.0.2
 
-  undici-types@6.21.0: {}
-
   undici-types@7.12.0: {}
 
   undici-types@8.9.0: {}
@@ -3988,12 +3916,12 @@ snapshots:
 
   vary@1.1.2: {}
 
-  vite-plugin-devtools-json@1.1.2(vite@8.4.3(@types/node@24.5.2)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)):
+  vite-plugin-devtools-json@1.1.2(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)):
     dependencies:
       uuid: 14.0.3
-      vite: 8.4.3(@types/node@24.5.2)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)
+      vite: 8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)
 
-  vite@8.4.3(@types/node@22.15.3)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1):
+  vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -4001,7 +3929,7 @@ snapshots:
       rolldown: 1.4.0
       tinyglobby: 0.2.17
     optionalDependencies:
-      '@types/node': 22.15.3
+      '@types/node': 26.6.12
       esbuild: 0.27.3
       fsevents: 2.3.3
       jiti: 2.7.0
@@ -4009,30 +3937,9 @@ snapshots:
       tsx: 4.21.0
       yaml: 2.6.1
 
-  vite@8.4.3(@types/node@24.5.2)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1):
-    dependencies:
-      lightningcss: 1.33.0
-      picomatch: 4.0.7
-      postcss: 8.5.35
-      rolldown: 1.4.0
-      tinyglobby: 0.2.17
+  vitefu@1.1.4(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)):
     optionalDependencies:
-      '@types/node': 24.5.2
-      esbuild: 0.27.3
-      fsevents: 2.3.3
-      jiti: 2.7.0
-      napi-windows-process-start-time: 0.1.0
-      tsx: 4.21.0
-      yaml: 2.6.1
-
-  vitefu@1.1.4(vite@8.4.3(@types/node@22.15.3)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)):
-    optionalDependencies:
-      vite: 8.4.3(@types/node@22.15.3)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)
-    optional: true
-
-  vitefu@1.1.4(vite@8.4.3(@types/node@24.5.2)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)):
-    optionalDependencies:
-      vite: 8.4.3(@types/node@24.5.2)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)
+      vite: 8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(tsx@4.21.0)(yaml@2.6.1)
 
   which-command@0.1.0: {}
 
