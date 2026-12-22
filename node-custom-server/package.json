@@ -25,7 +25,7 @@
     "@types/express": "^5.0.6",
     "@types/express-serve-static-core": "^5.1.4",
     "@types/morgan": "^1.9.10",
-    "@types/node": "^22",
+    "@types/node": "^26",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "cross-env": "^10.1.0",
