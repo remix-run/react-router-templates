@@ -72,3 +72,5 @@ If you have a template you have developed and maintain, please submit a PR to ad
 
 - [VITE-SHADCN](https://github.com/yluiop123/vite-shadcn) - a Shadcn Admin UI built with React Router 7 and Shadcn, Vite, React, Zustand.
 - [React Router with Material UI](https://github.com/mui/material-ui/tree/master/examples/material-ui-react-router-ts) - React Router 7 with [Material UI 7](https://mui.com/material-ui/getting-started/).
+
+- [React Router with a local background worker](https://github.com/primitivesystemsdev/examples/tree/main/examples/react-router-worker) - Queue a palette contrast report in a React Router 8 action, run it in a separate Node process and reopen the result after a restart.
